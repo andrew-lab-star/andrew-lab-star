@@ -1,6 +1,6 @@
-![Andrew Lim — Senior AI/ML Backend Engineer](banner.svg)
+# ![Andrew Lim — Senior AI/ML Backend Engineer](banner.svg)
 
-<p align="center"><a href="https://andrew-lab-star.github.io/"><strong>Explore my portfolio</strong></a> &nbsp; · &nbsp; <a href="https://andrew-lab-star.github.io/Andrew-Lim-Resume.pdf"><strong>Download my résumé</strong></a> &nbsp; · &nbsp; <a href="mailto:andrewlim1946@outlook.com"><strong>Email me</strong></a></p>
+<p align="center"><a href="https://andrew-lab-star.github.io/"><strong>Explore my portfolio</strong></a> &nbsp; · &nbsp; <a href="https://andrew-lab-star.github.io/Andrew-Lim-Resume.pdf"><strong>Download my résumé (PDF)</strong></a> &nbsp; · &nbsp; <a href="mailto:andrewlim1946@outlook.com"><strong>Email me</strong></a></p>
 
 ## About me
 

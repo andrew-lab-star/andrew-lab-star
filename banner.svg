@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 300" width="1080" height="300" role="img" aria-label="Andrew Lim, Senior AI/ML Backend Engineer">
+<defs>
+<linearGradient id="night"><stop stop-color="#081225"/><stop offset="1" stop-color="#152955"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#93c9ff" opacity=".2"/></pattern>
+</defs>
+<style>
+text{font-family:Arial,sans-serif}
+@media (prefers-reduced-motion:no-preference){
+.pair{animation:drift 4s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translateY(-14px)}to{transform:translateY(14px)}}
+.pulse{animation:trace 5s linear infinite}
+@keyframes trace{to{stroke-dashoffset:-620}}
+}
+</style>
+<rect width="1080" height="300" rx="24" fill="url(#night)"/>
+<rect width="1080" height="300" rx="24" fill="url(#grid)"/>
+<g transform="translate(626 228) rotate(-22)">
+<g class="pair" style="animation-delay:-0.00s"><path d="M0 0V0" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="0" cy="0" r="5" fill="#65f3ec"/><circle cx="0" cy="0" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-0.18s"><path d="M12 19.44V-19.44" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="12" cy="19.44" r="5" fill="#65f3ec"/><circle cx="12" cy="-19.44" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-0.36s"><path d="M24 37.27V-37.27" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="24" cy="37.27" r="5" fill="#65f3ec"/><circle cx="24" cy="-37.27" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-0.54s"><path d="M36 51.97V-51.97" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="36" cy="51.97" r="5" fill="#65f3ec"/><circle cx="36" cy="-51.97" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-0.72s"><path d="M48 62.34V-62.34" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="48" cy="62.34" r="5" fill="#65f3ec"/><circle cx="48" cy="-62.34" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-0.90s"><path d="M60 67.5V-67.5" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="60" cy="67.5" r="5" fill="#65f3ec"/><circle cx="60" cy="-67.5" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-1.08s"><path d="M72 67.03V-67.03" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="72" cy="67.03" r="5" fill="#65f3ec"/><circle cx="72" cy="-67.03" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-1.26s"><path d="M84 60.96V-60.96" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="84" cy="60.96" r="5" fill="#65f3ec"/><circle cx="84" cy="-60.96" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-1.44s"><path d="M96 49.79V-49.79" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="96" cy="49.79" r="5" fill="#65f3ec"/><circle cx="96" cy="-49.79" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-1.62s"><path d="M108 34.47V-34.47" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="108" cy="34.47" r="5" fill="#65f3ec"/><circle cx="108" cy="-34.47" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-1.80s"><path d="M120 16.27V-16.27" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="120" cy="16.27" r="5" fill="#65f3ec"/><circle cx="120" cy="-16.27" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-1.98s"><path d="M132 -3.29V3.29" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="132" cy="-3.29" r="5" fill="#65f3ec"/><circle cx="132" cy="3.29" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-2.16s"><path d="M144 -22.57V22.57" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="144" cy="-22.57" r="5" fill="#65f3ec"/><circle cx="144" cy="22.57" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-2.34s"><path d="M156 -39.97V39.97" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="156" cy="-39.97" r="5" fill="#65f3ec"/><circle cx="156" cy="39.97" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-2.52s"><path d="M168 -54.04V54.04" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="168" cy="-54.04" r="5" fill="#65f3ec"/><circle cx="168" cy="54.04" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-2.70s"><path d="M180 -63.58V63.58" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="180" cy="-63.58" r="5" fill="#65f3ec"/><circle cx="180" cy="63.58" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-2.88s"><path d="M192 -67.82V67.82" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="192" cy="-67.82" r="5" fill="#65f3ec"/><circle cx="192" cy="67.82" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-3.06s"><path d="M204 -66.4V66.4" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="204" cy="-66.4" r="5" fill="#65f3ec"/><circle cx="204" cy="66.4" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-3.24s"><path d="M216 -59.43V59.43" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="216" cy="-59.43" r="5" fill="#65f3ec"/><circle cx="216" cy="59.43" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-3.42s"><path d="M228 -47.49V47.49" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="228" cy="-47.49" r="5" fill="#65f3ec"/><circle cx="228" cy="47.49" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-3.60s"><path d="M240 -31.59V31.59" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="240" cy="-31.59" r="5" fill="#65f3ec"/><circle cx="240" cy="31.59" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-3.78s"><path d="M252 -13.06V13.06" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="252" cy="-13.06" r="5" fill="#65f3ec"/><circle cx="252" cy="13.06" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-3.96s"><path d="M264 6.57V-6.57" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="264" cy="6.57" r="5" fill="#65f3ec"/><circle cx="264" cy="-6.57" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-4.14s"><path d="M276 25.65V-25.65" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="276" cy="25.65" r="5" fill="#65f3ec"/><circle cx="276" cy="-25.65" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-4.32s"><path d="M288 42.59V-42.59" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="288" cy="42.59" r="5" fill="#65f3ec"/><circle cx="288" cy="-42.59" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-4.50s"><path d="M300 55.97V-55.97" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="300" cy="55.97" r="5" fill="#65f3ec"/><circle cx="300" cy="-55.97" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-4.68s"><path d="M312 64.68V-64.68" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="312" cy="64.68" r="5" fill="#65f3ec"/><circle cx="312" cy="-64.68" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-4.86s"><path d="M324 67.98V-67.98" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="324" cy="67.98" r="5" fill="#65f3ec"/><circle cx="324" cy="-67.98" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-5.04s"><path d="M336 65.61V-65.61" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="336" cy="65.61" r="5" fill="#65f3ec"/><circle cx="336" cy="-65.61" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-5.22s"><path d="M348 57.76V-57.76" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="348" cy="57.76" r="5" fill="#65f3ec"/><circle cx="348" cy="-57.76" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-5.40s"><path d="M360 45.08V-45.08" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="360" cy="45.08" r="5" fill="#65f3ec"/><circle cx="360" cy="-45.08" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-5.58s"><path d="M372 28.64V-28.64" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="372" cy="28.64" r="5" fill="#65f3ec"/><circle cx="372" cy="-28.64" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-5.76s"><path d="M384 9.81V-9.81" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="384" cy="9.81" r="5" fill="#65f3ec"/><circle cx="384" cy="-9.81" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-5.94s"><path d="M396 -9.84V9.84" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="396" cy="-9.84" r="5" fill="#65f3ec"/><circle cx="396" cy="9.84" r="5" fill="#9c95ff"/></g>
+<g class="pair" style="animation-delay:-6.12s"><path d="M408 -28.67V28.67" stroke="#669ce4" stroke-opacity=".55" stroke-width="2"/><circle cx="408" cy="-28.67" r="5" fill="#65f3ec"/><circle cx="408" cy="28.67" r="5" fill="#9c95ff"/></g>
+</g>
+<text x="55" y="68" font-size="18" letter-spacing="4" fill="#7cf3e6">HEALTHCARE AI</text>
+<text x="50" y="152" font-size="84" letter-spacing="-4" font-weight="700" fill="#f6fbff">Andrew Lim<tspan fill="#72ceff">.</tspan></text>
+<text x="55" y="199" font-size="30" fill="#c2d9ff">Senior AI/ML Backend Engineer</text>
+<g stroke="#365583"><path id="line" d="M55 249H151L166 236L179 254L196 215L213 269L227 249H526" fill="none" stroke="inherit" stroke-width="3"/>
+<use href="#line" class="pulse" style="stroke:#70efff" stroke-dasharray="72 548" stroke-linecap="round"/>
+</g></svg>

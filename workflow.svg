@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="152" viewBox="0 0 1080 152" role="img" aria-label="Clinical audio flows through context retrieval and note generation to clinician review">
+<style>
+text{font:600 23px Arial,sans-serif;fill:#eff7ff;text-anchor:middle}
+@media(prefers-reduced-motion:no-preference){
+.stream{animation:move 2s linear infinite}
+@keyframes move{to{stroke-dashoffset:-138.5}}
+}
+</style>
+<rect width="1080" height="152" rx="18" fill="#0a1429"/>
+<path d="M125 76H956" stroke="#42577e" stroke-width="3"/>
+<path class="stream" d="M125 76H956" stroke="#65f3ec" stroke-width="7" stroke-dasharray="8 61.25" stroke-linecap="round"/>
+<g transform="translate(125 76)"><rect x="-106" y="-43" width="212" height="86" rx="14" stroke="#65f3ec" fill="#132648"/><text y="8">Clinical audio</text></g>
+<g transform="translate(402 76)"><rect x="-106" y="-43" width="212" height="86" rx="14" stroke="#67b4ff" fill="#132648"/><text y="8">Retrieve context</text></g>
+<g transform="translate(679 76)"><rect x="-106" y="-43" width="212" height="86" rx="14" stroke="#ac98ff" fill="#132648"/><text y="8">Draft note</text></g>
+<g transform="translate(956 76)"><rect x="-106" y="-43" width="212" height="86" rx="14" stroke="#65f3ec" fill="#132648"/><text y="8">Clinical review</text></g>
+</svg>
